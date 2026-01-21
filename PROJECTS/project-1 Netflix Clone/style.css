@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(assets/images/bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 72vh;
+    position: relative;
+}
+
+.main .box {
+    position: absolute;
+    top: 0;
+    height: 72vh;
+    width: 100%;
+    opacity: 0.7;
+    background-color: black;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+
+
+}
+
+nav img {
+    color: red;
+    width: 155px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.text {
+    height: calc(100% - 100px);
+    font-family: "Martel Sans", sans-serif;
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.text> :first-child {
+    /* font-family: "Poppins", sans-serif; */
+    font-weight: bolder;
+    font-size: 48px;
+}
+
+.text> :nth-child(2) {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.text> :nth-child(3) {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(49, 47, 47);
+    position: relative;
+    z-index: 20;
+}
+
+.btn {
+    padding: 5px 15px;
+    background-color: rgba(20, 20, 20, 0.9);
+    border: 1px solid rgba(238, 243, 243, 0.5);
+    border-radius: 5px;
+    color: white;
+    font-weight: 500;
+
+}
+
+.entry {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+    font-weight: 600;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+
+}
+
+.main input {
+    padding: 11px 100px 11px 15px;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 4px;
+    background-color: rgba(20, 20, 20, 0.7);
+    border: 1px solid rgba(238, 243, 243, 0.5);
+
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    gap: 100px;
+    /* height: 90vh; */
+}
+
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+    max-width: 450px;
+    position: relative;
+    z-index: 10;
+    top: 0px;
+}
+
+.secImg video {
+    position: absolute;
+    right: 1px;
+    top: 55px;
+    max-width: 389px;
+}
+
+.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0px;
+}
+
+.first>div :first-child {
+    font-weight: bolder;
+    font-size: 48px;
+}
+
+.first>div :nth-child(2) {
+    font-size: 24px;
+}
+
+.faq h2 {
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.faqbox {
+    background-color: rgb(34, 31, 31);
+    color: white;
+    font-size: 20px;
+    padding: 25px;
+    margin: 10px auto;
+    max-width: 70vw;
+    justify-content: space-between;
+    display: flex;
+}
+
+.faqbox:hover {
+    background-color: #414144;
+    transition: all 1.7s ease-out;
+
+}
+
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+
+footer .que {
+    padding: 34px 0px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+.footer a {
+    color: white;
+    font-size: 14px;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 23px;
+}
+
+@media screen and (max-width: 1300px) {
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        max-width: 90vw;
+    }
+
+    .text> :first-child {
+        font-weight: bolder;
+        font-size: 32px;
+    }
+
+    .first>div :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        color: white;
+        gap: 25px;
+    }
+
+    .secImg img {
+        max-width: 310px;
+        position: relative;
+        z-index: 10;
+        top: 0px;
+    }
+
+    .secImg video {
+        position: absolute;
+        right: 1px;
+        top: 55px;
+        max-width: 288px;
+    }
+
+    .entry {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+    }
+}

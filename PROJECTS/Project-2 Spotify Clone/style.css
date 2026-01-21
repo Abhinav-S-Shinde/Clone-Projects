@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* --- For Webkit Browsers (Chrome, Edge, Safari, Opera) --- */
+
+/* 1. Set the width of the scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+    /* Width of the vertical scrollbar */
+}
+
+/* 2. The Track (Background) - Set to Black */
+::-webkit-scrollbar-track {
+    background: #000000;
+    /* Black background */
+}
+
+/* 3. The Handle (Thumb) - Set to Grey */
+::-webkit-scrollbar-thumb {
+    background: #888888;
+    /* Grey color */
+    border-radius: 6px;
+    /* Rounds the corners of the handle */
+    border: 3px solid #000000;
+    /* Creates padding around the handle using a border matching the background */
+}
+
+/* 4. Handle on Hover - Optional: Lighter grey when you mouse over it */
+::-webkit-scrollbar-thumb:hover {
+    background: #555555;
+    /* Darker grey on hover */
+}
+
+/* --- For Firefox --- */
+/* Firefox uses standard properties usually applied to the html or body */
+html {
+    /* Format: <thumb-color> <track-color> */
+    scrollbar-color: #888888 #000000;
+    scrollbar-width: thin;
+    /* Options: auto, thin, none */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: white
+}
+
+.container {
+    /* border: 2px solid red; */
+    display: flex;
+    background-color: black;
+
+}
+
+.left {
+    /* border: 2px solid red; */
+    width: 25vw;
+    margin: 3px;
+    padding: 9px;
+    /* background-color: black; */
+}
+
+.right {
+    /* border: 2px solid red; */
+    position: relative;
+    width: 75vw;
+    margin: 3px;
+    background-color: #121212;
+    border-radius: 8px;
+    margin-top: 18px;
+    /* background-color: black; */
+}
+
+.home ul li {
+    display: flex;
+    width: 15px;
+    gap: 7px;
+    color: white;
+    padding-top: 15px;
+}
+
+.home {
+    background-color: #121212;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 6px;
+}
+
+.library {
+    color: white;
+    background-color: #121212;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 6px;
+}
+
+.invert {
+    filter: invert(1);
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    gap: 7px;
+    color: white;
+}
+
+.heading img {
+
+    width: 25px;
+
+}
+
+.library {
+    position: relative;
+    min-height: 70vh;
+}
+
+.footer {
+    display: flex;
+    position: absolute;
+    font-size: 10px;
+    gap: 10px;
+    padding: 10px;
+    bottom: 0px;
+    right: 2px;
+
+}
+
+.footer a {
+    color: grey;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 11px 15px;
+    background-color: rgb(34, 34, 34);
+}
+
+.spotifyplaylist {
+    padding: 15px;
+}
+
+.cardcontainer {
+    display: flex;
+    margin: 22px 17px;
+    flex-wrap: wrap;
+    overflow-y: scroll;
+    max-height: 70vh;
+}
+
+.card {
+    border: 2px solid red;
+    width: 200px;
+    padding: 10px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.card>* {
+    padding-top: 5px;
+}
+
+.play {
+    position: absolute;
+    bottom: 55px;
+    right: 10px;
+    opacity: 0;
+    transition: all 0.1s ease-out;
+}
+
+.card:hover .play {
+    opacity: 1;
+    bottom: 84px;
+}
+
+.signupbtn {
+    background-color: rgb(34, 34, 34);
+    color: rgb(156, 148, 148);
+    font-weight: bold;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.signupbtn:hover {
+    font-size: 16px;
+    color: white
+}
+
+.buttons>* {
+    margin: 0px 10px;
+}
+
+.loginbtn {
+    background-color: white;
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 15px;
+    width: 70px;
+    font-weight: 400;
+    font-size: 14px;
+    transform: scale(1);
+}
+
+.loginbtn:hover {
+    transform: scale(1.08);
+    font-weight: bold;
+}
+
+.playbar {
+    position: absolute;
+    bottom: 0px;
+    background-color: white;
+    width: 91%;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+}
+
+.songlist ul{
+    padding: 0 12px;
+}
+
+.songlist ul li {
+    list-style-type: decimal;
+}
